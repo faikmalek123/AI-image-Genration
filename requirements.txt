@@ -1,3 +1,7 @@
 streamlit
+torch
+diffusers
+transformers
+accelerate
+safetensors
 Pillow
-requests
